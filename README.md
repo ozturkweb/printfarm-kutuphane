@@ -7,7 +7,7 @@
 ![Ücretsiz](https://img.shields.io/badge/%C3%BCcretsiz-evet-brightgreen)
 ![Dil](https://img.shields.io/badge/dil-T%C3%BCrk%C3%A7e-red)
 
-[**⬇ İndir**](https://github.com/ozturkweb/printfarm-kutuphane/releases/latest) · [PrintFarm MOM (profesyonel sürüm)](https://github.com/ozturkweb/printfarm-mom/releases/latest)
+[**⬇ İndir**](https://github.com/ozturkweb/PrintFarm-MOM-Katalog/releases/latest) · [PrintFarm MOM (profesyonel sürüm)](https://github.com/ozturkweb/printfarm-mom/releases/latest)
 
 ---
 
@@ -52,7 +52,7 @@ PrintFarm Kütüphane bu dağınıklığı **dosyalarınıza dokunmadan** düzen
 
 ## Kurulum
 
-1. [Son sürümü indirin](https://github.com/ozturkweb/printfarm-kutuphane/releases/latest).
+1. [Son sürümü indirin](https://github.com/ozturkweb/PrintFarm-MOM-Katalog/releases/latest).
 2. İki seçenek:
    - **Kurulum:** `PrintFarmKutuphane-Kurulum-1.0.0.exe` dosyasını çalıştırın (yönetici izni gerekmez, kullanıcı klasörüne kurulur).
    - **Taşınabilir:** `PrintFarmKutuphane.exe` dosyasını indirip doğrudan açın. Kurulum gerekmez.
